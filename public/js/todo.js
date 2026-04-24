@@ -1,4 +1,4 @@
-const API_URL_BASE= "http://todo-project.test/api/Task"
+const API_URL_BASE= "/api/Task"
 
 function createTaskCard(task) {
     const card = document.createElement("div");
